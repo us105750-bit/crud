@@ -1,0 +1,75 @@
+{
+  "employees": [
+    {
+      "id": "361e",
+      "username": "test",
+      "email": "tes@email.com",
+      "password": "123456789",
+      "empId": "jndjabhu",
+      "designation": "manager",
+      "age": "20",
+      "dateOfJoining": "2022-05-04"
+    },
+    {
+      "id": "0770",
+      "username": "test",
+      "email": "tes@email.com",
+      "password": "12546789",
+      "empId": "jndjabhu",
+      "designation": "manager",
+      "age": "20",
+      "dateOfJoining": "2022-05-04"
+    },
+    {
+      "id": "54b6",
+      "username": "user",
+      "email": "user@email.com",
+      "password": "123456789",
+      "empId": "2546",
+      "designation": "Manager",
+      "age": "23",
+      "dateOfJoining": "2025-10-29"
+    },
+    {
+      "id": "91f4",
+      "username": "Ashhh@",
+      "email": "ash@gmail.com",
+      "password": "02588520",
+      "empId": "EMP654",
+      "designation": "HR",
+      "age": "24",
+      "dateOfJoining": "2025-11-26"
+    },
+    {
+      "id": "54cb",
+      "username": "Ashhh@",
+      "email": "ash@gmail.com",
+      "password": "02588520",
+      "empId": "EMP654",
+      "designation": "HR",
+      "age": "24",
+      "dateOfJoining": "2025-11-26"
+    },
+    {
+      "id": "05ee",
+      "username": "Brock",
+      "email": "Brock@gmail.com",
+      "password": "123456",
+      "empId": "EMP654",
+      "designation": "HR",
+      "age": "22",
+      "dateOfJoining": "2025-11-13"
+    },
+    {
+      "id": "0f63",
+      "username": "",
+      "email": "",
+      "password": "",
+      "empId": "",
+      "designation": "",
+      "age": "",
+      "dateOfJoining": ""
+    }
+  ],
+  "admin": []
+}
